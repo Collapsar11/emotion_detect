@@ -1,0 +1,49 @@
+{
+  "run_name": "audio_teacher_imu_student_seqdistill_hyx0405_slx0403_egemaps",
+  "audio_feature_mode": "egemaps",
+  "teacher_audio_view": "raw_plus_delta",
+  "student_imu_view": "delta_adapt",
+  "seq_channels": [
+    "ax",
+    "ay",
+    "az",
+    "gx",
+    "gy",
+    "gz",
+    "amag",
+    "gmag"
+  ],
+  "seq_len": 128,
+  "temperature": 2.0,
+  "kd_alpha": 0.35,
+  "feat_alpha": 0.35,
+  "distill_epochs": 200,
+  "teacher_proj_dim": 64,
+  "cnn_width": 64,
+  "results": [
+    {
+      "route": "imu_seq_distilled",
+      "feature_mode": "teacher=raw_plus_delta|student_seq=delta_adapt",
+      "acc_before": 0.2097227837643047,
+      "f1_before": 0.1070138300432058,
+      "acc_after": 0.965835779703623,
+      "f1_after": 0.9668362382489213
+    },
+    {
+      "route": "teacher_audio",
+      "feature_mode": "teacher=raw_plus_delta|student_seq=delta_adapt",
+      "acc_before": 0.2891082321092692,
+      "f1_before": 0.20138553998568998,
+      "acc_after": 0.8117847662910682,
+      "f1_after": 0.8055298306070353
+    },
+    {
+      "route": "imu_logreg",
+      "feature_mode": "teacher=raw_plus_delta|student_seq=delta_adapt",
+      "acc_before": 0.2099249389139874,
+      "f1_before": 0.1047156917200074,
+      "acc_after": 0.7503999156221983,
+      "f1_after": 0.7613949608415762
+    }
+  ]
+}

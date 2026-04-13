@@ -1,0 +1,81 @@
+{
+  "manifest_path": "/Users/shiluxin/Desktop/AIOT/project/proposal/thesis/data/windowed_20260403_0403/manifest_windowed.csv",
+  "calm_label": "calm",
+  "calibration_per_subject": 12,
+  "seed": 42,
+  "test_size": 0.2,
+  "results": [
+    {
+      "mode": "no_calibration",
+      "setting": "audio_only",
+      "n_train": 256,
+      "n_test": 65,
+      "accuracy": 0.8769230769230769,
+      "macro_f1": 0.8449292253640079
+    },
+    {
+      "mode": "no_calibration",
+      "setting": "imu_only",
+      "n_train": 256,
+      "n_test": 65,
+      "accuracy": 0.8769230769230769,
+      "macro_f1": 0.8810475904297413
+    },
+    {
+      "mode": "no_calibration",
+      "setting": "early_fusion",
+      "n_train": 256,
+      "n_test": 65,
+      "accuracy": 0.9692307692307692,
+      "macro_f1": 0.9711334808786084
+    },
+    {
+      "mode": "audio_only_calibration",
+      "setting": "audio_only",
+      "n_train": 256,
+      "n_test": 65,
+      "accuracy": 0.8769230769230769,
+      "macro_f1": 0.8449292253640079
+    },
+    {
+      "mode": "audio_only_calibration",
+      "setting": "imu_only",
+      "n_train": 256,
+      "n_test": 65,
+      "accuracy": 0.8769230769230769,
+      "macro_f1": 0.8810475904297413
+    },
+    {
+      "mode": "audio_only_calibration",
+      "setting": "early_fusion",
+      "n_train": 256,
+      "n_test": 65,
+      "accuracy": 0.9692307692307692,
+      "macro_f1": 0.9711334808786084
+    },
+    {
+      "mode": "both_calibration",
+      "setting": "audio_only",
+      "n_train": 256,
+      "n_test": 65,
+      "accuracy": 0.8769230769230769,
+      "macro_f1": 0.8449292253640079
+    },
+    {
+      "mode": "both_calibration",
+      "setting": "imu_only",
+      "n_train": 256,
+      "n_test": 65,
+      "accuracy": 0.8769230769230769,
+      "macro_f1": 0.8810475904297413
+    },
+    {
+      "mode": "both_calibration",
+      "setting": "early_fusion",
+      "n_train": 256,
+      "n_test": 65,
+      "accuracy": 0.9692307692307692,
+      "macro_f1": 0.9711334808786084
+    }
+  ]
+}

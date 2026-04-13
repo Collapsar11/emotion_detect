@@ -1,0 +1,4 @@
+route,feature_mode,acc_before,f1_before,acc_after,f1_after
+teacher_audio,teacher=raw_plus_delta|student=delta_adapt,0.2905408968657162,0.20186238554664088,0.8428639232162005,0.8350992208299141
+imu_distilled,teacher=raw_plus_delta|student=delta_adapt,0.22832984688944752,0.15004706447135296,0.762045810114789,0.7667790654601763
+imu_logreg,teacher=raw_plus_delta|student=delta_adapt,0.2099249389139874,0.10433175168627865,0.7610174556577074,0.7724607528171266

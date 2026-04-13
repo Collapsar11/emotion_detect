@@ -1,0 +1,85 @@
+{
+  "run_name": "fewshot_multimodal_hyx0405_slx0403_wav2vec2",
+  "audio_feature_mode": "wav2vec2_stats",
+  "audio_view_modes": [
+    "raw",
+    "delta_adapt",
+    "raw_plus_delta"
+  ],
+  "k_shot": 5,
+  "adapt_weight": 4,
+  "logreg_c": 1.0,
+  "class_weight": "balanced",
+  "results": [
+    {
+      "route": "audio_only",
+      "feature_mode": "delta_adapt",
+      "acc_before": 0.24427373565137905,
+      "f1_before": 0.1612920216130724,
+      "acc_after": 0.8445339005396664,
+      "f1_after": 0.8363369157423097,
+      "acc_gain": 0.6002601648882874,
+      "f1_gain": 0.6750448941292373
+    },
+    {
+      "route": "audio_only",
+      "feature_mode": "raw",
+      "acc_before": 0.24427373565137905,
+      "f1_before": 0.1612920216130724,
+      "acc_after": 0.8445339005396664,
+      "f1_after": 0.8363369157423097,
+      "acc_gain": 0.6002601648882874,
+      "f1_gain": 0.6750448941292373
+    },
+    {
+      "route": "audio_only",
+      "feature_mode": "raw_plus_delta",
+      "acc_before": 0.23813876632622566,
+      "f1_before": 0.1495662655743301,
+      "acc_after": 0.8494383602580555,
+      "f1_after": 0.8406122367878073,
+      "acc_gain": 0.6112995939318298,
+      "f1_gain": 0.6910459712134771
+    },
+    {
+      "route": "early_fusion",
+      "feature_mode": "delta_adapt",
+      "acc_before": 0.4296060611387488,
+      "f1_before": 0.3751315792289144,
+      "acc_after": 0.8545449751261273,
+      "f1_after": 0.8536278533225838,
+      "acc_gain": 0.4249389139873785,
+      "f1_gain": 0.47849627409366935
+    },
+    {
+      "route": "early_fusion",
+      "feature_mode": "raw",
+      "acc_before": 0.25081301527589783,
+      "f1_before": 0.1637654552739085,
+      "acc_after": 0.8342855133861866,
+      "f1_after": 0.8319178980370103,
+      "acc_gain": 0.5834724981102888,
+      "f1_gain": 0.6681524427631018
+    },
+    {
+      "route": "early_fusion",
+      "feature_mode": "raw_plus_delta",
+      "acc_before": 0.3105454673299699,
+      "f1_before": 0.24698944285595786,
+      "acc_after": 0.8549492854254926,
+      "f1_after": 0.8503825393991792,
+      "acc_gain": 0.5444038180955227,
+      "f1_gain": 0.6033930965432213
+    },
+    {
+      "route": "imu_only",
+      "feature_mode": "raw",
+      "acc_before": 0.21279026842688137,
+      "f1_before": 0.10542038974020826,
+      "acc_after": 0.7067959287710724,
+      "f1_after": 0.7114739623979551,
+      "acc_gain": 0.4940056603441911,
+      "f1_gain": 0.606053572657747
+    }
+  ]
+}

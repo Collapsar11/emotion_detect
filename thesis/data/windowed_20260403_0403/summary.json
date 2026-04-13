@@ -1,0 +1,17 @@
+{
+  "input_root": "/Users/shiluxin/Desktop/AIOT/project/xiaozhi-esp32/captures/20260403_172041/0403",
+  "output_root": "/Users/shiluxin/Desktop/AIOT/project/proposal/thesis/data/windowed_20260403_0403",
+  "window_sec": 6.0,
+  "hop_sec": 3.0,
+  "min_per_label": 30,
+  "secondary_hop_sec": 1.5,
+  "n_samples": 333,
+  "by_label": {
+    "afraid": 51,
+    "angry": 43,
+    "calm": 69,
+    "happy": 51,
+    "sad": 75,
+    "surprised": 44
+  }
+}

@@ -1,0 +1,14 @@
+mode,setting,accuracy,macro_f1,audio_feature_mode
+no_calibration,audio_only,0.3156934306569343,0.2706239035213099,egemaps
+audio_only_calibration,audio_only_delta,0.45985401459854014,0.41643582887790576,egemaps
+both_calibration,audio_only_delta,0.45985401459854014,0.41643582887790576,egemaps
+audio_only_calibration,audio_only_raw_plus_delta,0.43613138686131386,0.4092914612971474,egemaps
+both_calibration,audio_only_raw_plus_delta,0.43613138686131386,0.4092914612971474,egemaps
+no_calibration,early_fusion,0.3248175182481752,0.2688200545498112,egemaps
+audio_only_calibration,early_fusion_delta,0.3083941605839416,0.27663050168741227,egemaps
+both_calibration,early_fusion_delta,0.3722627737226277,0.3490087572263378,egemaps
+audio_only_calibration,early_fusion_raw_plus_delta,0.33941605839416056,0.3170851981337612,egemaps
+both_calibration,early_fusion_raw_plus_delta,0.3886861313868613,0.3756694404261935,egemaps
+audio_only_calibration,imu_only,0.22992700729927007,0.16882102595052662,egemaps
+both_calibration,imu_only,0.2956204379562044,0.279756481386557,egemaps
+no_calibration,imu_only,0.22992700729927007,0.16882102595052662,egemaps

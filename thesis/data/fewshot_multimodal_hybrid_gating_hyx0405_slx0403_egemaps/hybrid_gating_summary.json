@@ -1,0 +1,90 @@
+{
+  "run_name": "fewshot_multimodal_hybrid_gating_hyx0405_slx0403_egemaps",
+  "audio_feature_mode": "egemaps",
+  "audio_view_modes": [
+    "raw",
+    "delta_adapt",
+    "raw_plus_delta"
+  ],
+  "imu_view_modes": [
+    "raw",
+    "delta_adapt",
+    "raw_plus_delta"
+  ],
+  "k_shot": 5,
+  "adapt_weight": 4,
+  "results": [
+    {
+      "route": "hybrid_gating",
+      "feature_mode": "a=delta_adapt|i=raw",
+      "acc_before": 0.3093501151405418,
+      "f1_before": 0.2073467792909017,
+      "acc_after": 0.8242392813823897,
+      "f1_after": 0.830633431837427
+    },
+    {
+      "route": "hybrid_gating",
+      "feature_mode": "a=raw_plus_delta|i=raw",
+      "acc_before": 0.25720287587673807,
+      "f1_before": 0.15773291911058582,
+      "acc_after": 0.824037126232707,
+      "f1_after": 0.8297484704577772
+    },
+    {
+      "route": "hybrid_gating",
+      "feature_mode": "a=delta_adapt|i=delta_adapt",
+      "acc_before": 0.3093501151405418,
+      "f1_before": 0.2073467792909017,
+      "acc_after": 0.8199412871130487,
+      "f1_after": 0.8262326374508924
+    },
+    {
+      "route": "hybrid_gating",
+      "feature_mode": "a=raw_plus_delta|i=delta_adapt",
+      "acc_before": 0.25720287587673807,
+      "f1_before": 0.15773291911058582,
+      "acc_after": 0.8164694921511066,
+      "f1_after": 0.8223485467085561
+    },
+    {
+      "route": "hybrid_gating",
+      "feature_mode": "a=raw|i=raw",
+      "acc_before": 0.3093501151405418,
+      "f1_before": 0.2073467792909017,
+      "acc_after": 0.8156432928437076,
+      "f1_after": 0.8223290517734843
+    },
+    {
+      "route": "hybrid_gating",
+      "feature_mode": "a=raw|i=delta_adapt",
+      "acc_before": 0.3093501151405418,
+      "f1_before": 0.2073467792909017,
+      "acc_after": 0.8156432928437076,
+      "f1_after": 0.8221643897711484
+    },
+    {
+      "route": "hybrid_gating",
+      "feature_mode": "a=delta_adapt|i=raw_plus_delta",
+      "acc_before": 0.3077152952344121,
+      "f1_before": 0.20692401283532208,
+      "acc_after": 0.7937490111976374,
+      "f1_after": 0.8000795256074148
+    },
+    {
+      "route": "hybrid_gating",
+      "feature_mode": "a=raw|i=raw_plus_delta",
+      "acc_before": 0.3077152952344121,
+      "f1_before": 0.20692401283532208,
+      "acc_after": 0.7937490111976374,
+      "f1_after": 0.8000795256074148
+    },
+    {
+      "route": "hybrid_gating",
+      "feature_mode": "a=raw_plus_delta|i=raw_plus_delta",
+      "acc_before": 0.30341730096507114,
+      "f1_before": 0.2002761715482192,
+      "acc_after": 0.7935468560479547,
+      "f1_after": 0.8000833728620886
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "run_name": "audio_teacher_imu_student_hyx0405_slx0403_egemaps",
+  "audio_feature_mode": "egemaps",
+  "teacher_audio_view": "raw_plus_delta",
+  "student_imu_view": "delta_adapt",
+  "temperature": 2.0,
+  "distill_alpha": 0.5,
+  "distill_epochs": 150,
+  "results": [
+    {
+      "route": "teacher_audio",
+      "feature_mode": "teacher=raw_plus_delta|student=delta_adapt",
+      "acc_before": 0.2905408968657162,
+      "f1_before": 0.20186238554664088,
+      "acc_after": 0.8428639232162005,
+      "f1_after": 0.8350992208299141
+    },
+    {
+      "route": "imu_distilled",
+      "feature_mode": "teacher=raw_plus_delta|student=delta_adapt",
+      "acc_before": 0.22832984688944752,
+      "f1_before": 0.15004706447135296,
+      "acc_after": 0.762045810114789,
+      "f1_after": 0.7667790654601763
+    },
+    {
+      "route": "imu_logreg",
+      "feature_mode": "teacher=raw_plus_delta|student=delta_adapt",
+      "acc_before": 0.2099249389139874,
+      "f1_before": 0.10433175168627865,
+      "acc_after": 0.7610174556577074,
+      "f1_after": 0.7724607528171266
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "rows": [
+    {
+      "mode": "no_calibration",
+      "setting": "audio_only",
+      "accuracy": 0.7435897435897436,
+      "macro_f1": 0.7416971916971917
+    },
+    {
+      "mode": "no_calibration",
+      "setting": "imu_only",
+      "accuracy": 0.9743589743589743,
+      "macro_f1": 0.9760683760683762
+    },
+    {
+      "mode": "no_calibration",
+      "setting": "early_fusion",
+      "accuracy": 0.9743589743589743,
+      "macro_f1": 0.9760683760683762
+    },
+    {
+      "mode": "audio_only_calibration",
+      "setting": "audio_only",
+      "accuracy": 0.8108108108108109,
+      "macro_f1": 0.8062271062271061
+    },
+    {
+      "mode": "audio_only_calibration",
+      "setting": "imu_only",
+      "accuracy": 0.972972972972973,
+      "macro_f1": 0.9760683760683762
+    },
+    {
+      "mode": "audio_only_calibration",
+      "setting": "early_fusion",
+      "accuracy": 0.972972972972973,
+      "macro_f1": 0.9760683760683762
+    },
+    {
+      "mode": "both_calibration",
+      "setting": "audio_only",
+      "accuracy": 0.8108108108108109,
+      "macro_f1": 0.8062271062271061
+    },
+    {
+      "mode": "both_calibration",
+      "setting": "imu_only",
+      "accuracy": 0.972972972972973,
+      "macro_f1": 0.9760683760683762
+    },
+    {
+      "mode": "both_calibration",
+      "setting": "early_fusion",
+      "accuracy": 0.972972972972973,
+      "macro_f1": 0.9760683760683762
+    }
+  ]
+}
